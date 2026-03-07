@@ -82,6 +82,17 @@ Any GPL-backed workflow must remain an optional plugin or clearly isolated exter
 - Keep each commit scoped to the completed change set; do not fold unrelated working tree changes into the push.
 - If a push cannot be completed because the remote, authentication, or network is unavailable, Codex must report that failure clearly in its final response.
 
+## Milestone execution rules
+
+- Before any substantive work, read `milestones/CURRENT_MILESTONE.md`.
+- Then read the active milestone file referenced there.
+- Treat `milestones/CURRENT_MILESTONE.md` as the single source of truth for the current stage, current status, blockers, next unresolved issue, and milestone exit criteria.
+- Do not ask the user for “next steps” when the milestone files already define them.
+- Unless explicitly instructed otherwise, proceed to the next unresolved issue listed in the active milestone.
+- At the end of every substantive work session, update both `milestones/CURRENT_MILESTONE.md` and the active milestone file.
+- When the current milestone exit criteria are satisfied, advance immediately to the next milestone and update `milestones/CURRENT_MILESTONE.md` accordingly.
+- Keep detailed progress, stage tracking, blockers, and issue sequencing in `milestones/` rather than expanding `AGENTS.md`.
+
 ## Change protocol
 
 ### For a new skill

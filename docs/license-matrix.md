@@ -12,10 +12,15 @@ The core repository should remain permissive unless there is a deliberate strate
 
 | Tool / package | Intended role | License posture | Core or plugin? |
 | --- | --- | --- | --- |
+| BIDS Validator (`bids-validator-deno`) | BIDS structural validation CLI | permissive | core |
+| OpenNeuro CLI | Public OpenNeuro archive fetch CLI | permissive external CLI | core |
 | PyBIDS | query / summarize BIDS datasets | permissive | core |
+| DataLad | Optional annex-aware dataset hydration helper | permissive optional helper | core / optional |
+| git-annex | Optional low-level annex hydration fallback | copyleft external executable boundary | external executable |
 | MNE-Python | EEG/MEG/iEEG analysis backend | permissive | core |
 | MNE-BIDS | BIDS <-> MNE bridge | permissive | core |
 | MNE-BIDS-Pipeline | BIDS electrophysiology pipeline | permissive | core |
+| pydeface | Optional MRI defacing helper for manual/reviewed workflows | MIT wrapper with external FSL runtime expectations | external optional/manual |
 | Nilearn | fMRI modeling / decoding / plotting | permissive | core |
 | fMRIPrep | fMRI preprocessing | permissive | core |
 | PyNWB | NWB read/write API | permissive | core |

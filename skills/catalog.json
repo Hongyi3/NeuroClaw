@@ -8,7 +8,7 @@
       "description": "Validates BIDS datasets and emits a fix-oriented metadata and compliance report.",
       "version": "0.1.0",
       "license": "MIT",
-      "status": "scaffolded",
+      "status": "implemented",
       "priority": "tier-a",
       "tags": [
         "neuroscience",
@@ -50,7 +50,7 @@
       "description": "Creates a de-identified copy of human neuro data and records the anonymization/defacing path.",
       "version": "0.1.0",
       "license": "MIT",
-      "status": "scaffolded",
+      "status": "implemented",
       "priority": "tier-a",
       "tags": [
         "neuroscience",
@@ -140,7 +140,7 @@
       "description": "Converts supported neurophysiology inputs to NWB and inspects schema and best-practice compliance.",
       "version": "0.1.0",
       "license": "MIT",
-      "status": "scaffolded",
+      "status": "implemented",
       "priority": "tier-a",
       "tags": [
         "neuroscience",
@@ -161,7 +161,7 @@
       "description": "Fetches public OpenNeuro datasets reproducibly and records accession/version provenance.",
       "version": "0.1.0",
       "license": "MIT",
-      "status": "scaffolded",
+      "status": "implemented",
       "priority": "tier-a",
       "tags": [
         "neuroscience",

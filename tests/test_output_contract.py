@@ -64,11 +64,11 @@ def test_initialize_report_bundle_creates_optional_nidm(tmp_path: Path) -> None:
     assert bundle_paths(report_root) == EXPECTED_BUNDLE_PATHS | {"provenance/nidm"}
 
 
-def test_run_command_initializes_bundle(tmp_path: Path) -> None:
+def test_scaffolded_run_command_initializes_bundle(tmp_path: Path) -> None:
     report_root = tmp_path / "report"
 
     completed = subprocess.run(
-        [sys.executable, "clawneuro.py", "run", "bids-validate", "--output", str(report_root)],
+        [sys.executable, "clawneuro.py", "run", "dandi-fetch", "--output", str(report_root)],
         cwd=ROOT,
         capture_output=True,
         text=True,

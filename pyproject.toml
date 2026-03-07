@@ -9,7 +9,13 @@ authors = [
   {name = "ClawNeuro Maintainers"}
 ]
 dependencies = [
-  "PyYAML>=6.0"
+  "PyYAML>=6.0",
+  "pybids>=0.20.0",
+  "bids-validator-deno>=2.4.1",
+  "mne-bids>=0.16.0",
+  "pynwb>=3.1.0",
+  "nwbinspector>=0.6.5",
+  "neuroconv[spikeglx]>=0.7.3"
 ]
 
 [project.optional-dependencies]

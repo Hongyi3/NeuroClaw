@@ -15,7 +15,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install PyYAML pytest
+          python -m pip install -e ".[dev]"
       - name: Generate skill catalog
         run: python scripts/generate_catalog.py
       - name: Validate scaffold
