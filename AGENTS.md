@@ -76,6 +76,12 @@ Any GPL-backed workflow must remain an optional plugin or clearly isolated exter
 4. verify skill discovery:
    `python clawneuro.py list`
 
+## Git workflow
+
+- After any completed substantive repo-tracked change, Codex must create a commit and push the current branch to the GitHub remote before ending the task.
+- Keep each commit scoped to the completed change set; do not fold unrelated working tree changes into the push.
+- If a push cannot be completed because the remote, authentication, or network is unavailable, Codex must report that failure clearly in its final response.
+
 ## Change protocol
 
 ### For a new skill
