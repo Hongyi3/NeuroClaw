@@ -1,0 +1,203 @@
+{
+  "project": "ClawNeuro",
+  "schema_version": "0.1.0",
+  "generated_from": "scripts/generate_catalog.py",
+  "skills": [
+    {
+      "name": "bids-validate",
+      "description": "Validates BIDS datasets and emits a fix-oriented metadata and compliance report.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "bids",
+        "validation",
+        "metadata"
+      ],
+      "trigger_keywords": [
+        "BIDS",
+        "validate dataset",
+        "metadata summary",
+        "openneuro check"
+      ],
+      "path": "skills/bids-validate/SKILL.md"
+    },
+    {
+      "name": "dandi-fetch",
+      "description": "Fetches public DANDI dandisets or assets reproducibly and records archive provenance.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "dandi",
+        "nwb",
+        "archive"
+      ],
+      "trigger_keywords": [
+        "DANDI",
+        "dandiset",
+        "download NWB",
+        "public neurophysiology"
+      ],
+      "path": "skills/dandi-fetch/SKILL.md"
+    },
+    {
+      "name": "deidentify-human-neuro",
+      "description": "Creates a de-identified copy of human neuro data and records the anonymization/defacing path.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "privacy",
+        "deidentification",
+        "human-data"
+      ],
+      "trigger_keywords": [
+        "anonymize",
+        "deface",
+        "deidentify",
+        "share human data"
+      ],
+      "path": "skills/deidentify-human-neuro/SKILL.md"
+    },
+    {
+      "name": "eegmeg-pipeline",
+      "description": "Runs a curated BIDS-based EEG/MEG/iEEG preprocessing and QC workflow.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-b",
+      "tags": [
+        "neuroscience",
+        "eeg",
+        "meg",
+        "ieeg",
+        "bids"
+      ],
+      "trigger_keywords": [
+        "EEG",
+        "MEG",
+        "iEEG",
+        "MNE",
+        "preprocess"
+      ],
+      "path": "skills/eegmeg-pipeline/SKILL.md"
+    },
+    {
+      "name": "fmri-pipeline",
+      "description": "Runs a curated BIDS-based fMRI QC and preprocessing workflow with analysis-ready outputs.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-b",
+      "tags": [
+        "neuroscience",
+        "fmri",
+        "bids",
+        "nipreps",
+        "nilearn"
+      ],
+      "trigger_keywords": [
+        "fMRI",
+        "fmriprep",
+        "MRIQC",
+        "Nilearn",
+        "BIDS app"
+      ],
+      "path": "skills/fmri-pipeline/SKILL.md"
+    },
+    {
+      "name": "neuro-orchestrator",
+      "description": "Routes neuroscience inputs and intents to the smallest correct standards-aware skill.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "orchestrator",
+        "bids",
+        "nwb",
+        "reproducibility"
+      ],
+      "trigger_keywords": [
+        "route",
+        "orchestrate",
+        "what skill",
+        "analyze dataset",
+        "plan workflow"
+      ],
+      "path": "skills/neuro-orchestrator/SKILL.md"
+    },
+    {
+      "name": "nwb-convert-validate",
+      "description": "Converts supported neurophysiology inputs to NWB and inspects schema and best-practice compliance.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "nwb",
+        "conversion",
+        "validation"
+      ],
+      "trigger_keywords": [
+        "NWB",
+        "convert to NWB",
+        "inspect NWB",
+        "neuroconv"
+      ],
+      "path": "skills/nwb-convert-validate/SKILL.md"
+    },
+    {
+      "name": "openneuro-fetch",
+      "description": "Fetches public OpenNeuro datasets reproducibly and records accession/version provenance.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "openneuro",
+        "bids",
+        "archive"
+      ],
+      "trigger_keywords": [
+        "OpenNeuro",
+        "download dataset",
+        "ds0",
+        "public BIDS"
+      ],
+      "path": "skills/openneuro-fetch/SKILL.md"
+    },
+    {
+      "name": "spike-pipeline",
+      "description": "Runs a curated extracellular electrophysiology workflow and emits QC, figures, tables, and full provenance.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "status": "scaffolded",
+      "priority": "tier-a",
+      "tags": [
+        "neuroscience",
+        "ecephys",
+        "spike-sorting",
+        "nwb"
+      ],
+      "trigger_keywords": [
+        "spike sorting",
+        "Neuropixels",
+        "ecephys",
+        "units",
+        "quality metrics"
+      ],
+      "path": "skills/spike-pipeline/SKILL.md"
+    }
+  ]
+}

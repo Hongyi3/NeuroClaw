@@ -1,0 +1,55 @@
+# ClawNeuro
+
+ClawNeuro is a standards-native neuroscience skill library for AI coding agents and researchers.
+
+Mission:
+- route neuroscience requests to trusted tools
+- keep private data local by default
+- emit reproducibility bundles
+- make each skill reviewable through SKILL.md
+
+Core standards:
+- BIDS
+- NWB
+- OpenNeuro
+- DANDI
+- openMINDS
+- NIDM
+- RO-Crate
+
+Core design rules:
+- the LLM does not do the science
+- each skill does one thing well
+- SKILL.md is the primary artifact
+- heavy backends are wrapped with curated configs
+- no modality is “supported” without benchmark coverage
+
+Initial skills:
+- neuro-orchestrator
+- bids-validate
+- openneuro-fetch
+- deidentify-human-neuro
+- nwb-convert-validate
+- dandi-fetch
+- spike-pipeline
+- eegmeg-pipeline
+- fmri-pipeline
+
+Initial release shape:
+- foundation: standards + archives
+- first flagship: NWB extracellular ephys
+- next wave: EEG/MEG/iEEG and fMRI
+
+Output contract:
+- use the canonical report bundle defined in `docs/output-contract.md`
+- keep skill-specific extras under `figures/`, `tables/`, or `provenance/`
+
+Read order for agents:
+1. README.md
+2. START_HERE.md
+3. AGENTS.md
+4. docs/standards-charter.md
+5. docs/architecture.md
+6. docs/issue-map.md
+7. target issue
+8. target skill SKILL.md

@@ -1,0 +1,13 @@
+skill: nwb-convert-validate
+status: scaffold
+backend:
+  primary: NeuroConv
+  validator: NWB Inspector
+inputs:
+  expects_raw_or_native_formats: true
+processing_profile:
+  mode: reviewed-defaults
+outputs:
+  qc: true
+  provenance: true
+  reproducibility_bundle: true

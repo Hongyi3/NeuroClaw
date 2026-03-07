@@ -1,0 +1,13 @@
+skill: spike-pipeline
+status: scaffold
+backend:
+  primary: SpikeInterface
+inputs:
+  expects_nwb: true
+processing_profile:
+  mode: reviewed-defaults
+outputs:
+  qc: true
+  figures: true
+  tables: true
+  reproducibility_bundle: true

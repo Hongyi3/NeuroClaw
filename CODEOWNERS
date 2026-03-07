@@ -1,0 +1,12 @@
+# Replace placeholder handles before enabling branch protection.
+/* @replace-with-project-lead
+/docs/ @replace-with-core-maintainer
+/benchmarks/ @replace-with-benchmark-steward
+/skills/bids-validate/ @replace-with-bids-maintainer
+/skills/openneuro-fetch/ @replace-with-bids-maintainer
+/skills/deidentify-human-neuro/ @replace-with-human-data-maintainer
+/skills/nwb-convert-validate/ @replace-with-nwb-maintainer
+/skills/dandi-fetch/ @replace-with-nwb-maintainer
+/skills/spike-pipeline/ @replace-with-ephys-maintainer
+/skills/eegmeg-pipeline/ @replace-with-eeg-maintainer
+/skills/fmri-pipeline/ @replace-with-fmri-maintainer

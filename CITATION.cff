@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use ClawNeuro, please cite the repository and the archived release."
+title: "ClawNeuro"
+type: software
+version: 0.1.0-alpha
+date-released: 2026-03-07
+license: MIT
+url: "https://github.com/REPLACE_WITH_ORG/ClawNeuro"
+repository-code: "https://github.com/REPLACE_WITH_ORG/ClawNeuro"
+abstract: >
+  ClawNeuro is a standards-native, local-first, reproducibility-first neuroscience skill
+  library for AI coding agents and researchers.
+authors:
+  - family-names: Maintainers
+    given-names: ClawNeuro
+keywords:
+  - neuroscience
+  - neuroinformatics
+  - BIDS
+  - NWB
+  - reproducibility
+  - AI agents

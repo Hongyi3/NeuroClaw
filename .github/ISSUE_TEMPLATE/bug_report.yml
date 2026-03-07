@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a defect in a skill, benchmark, or reproducibility path
+title: "[bug] "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Include command, dataset/accession, and skill name
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Provenance bundle details
+      description: Mention any report, logs, or checksum files available

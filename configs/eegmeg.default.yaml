@@ -1,0 +1,13 @@
+skill: eegmeg-pipeline
+status: scaffold
+backend:
+  primary: mne-bids-pipeline
+inputs:
+  expects_bids: true
+processing_profile:
+  mode: reviewed-defaults
+outputs:
+  qc: true
+  figures: true
+  tables: true
+  reproducibility_bundle: true

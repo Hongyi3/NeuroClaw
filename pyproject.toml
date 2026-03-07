@@ -1,0 +1,22 @@
+[project]
+name = "clawneuro"
+version = "0.1.0a0"
+description = "Standards-native neuroscience skill library for AI coding agents and researchers."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [
+  {name = "ClawNeuro Maintainers"}
+]
+dependencies = [
+  "PyYAML>=6.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

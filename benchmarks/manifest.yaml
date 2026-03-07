@@ -1,0 +1,78 @@
+benchmarks:
+  - id: openneuro-ds000246
+    tier: smoke
+    source: OpenNeuro
+    accession: ds000246
+    modalities: [MEG, MRI]
+    target_skills: [bids-validate, openneuro-fetch, eegmeg-pipeline]
+    purpose: "Fast MEG-BIDS structural and pipeline smoke test."
+    pinning_status: "freeze before first benchmarked release"
+
+  - id: openneuro-ds000247
+    tier: smoke
+    source: OpenNeuro
+    accession: ds000247
+    modalities: [MEG]
+    target_skills: [bids-validate, openneuro-fetch, eegmeg-pipeline]
+    purpose: "Resting-state MEG smoke test."
+
+  - id: openneuro-ds003844
+    tier: gold
+    source: OpenNeuro
+    accession: ds003844
+    modalities: [iEEG]
+    target_skills: [bids-validate, openneuro-fetch, eegmeg-pipeline]
+    purpose: "Clinical iEEG BIDS workflow benchmark."
+    pinning_status: "freeze before public support claim"
+
+  - id: openneuro-ds004798
+    tier: gold
+    source: OpenNeuro
+    accession: ds004798
+    modalities: [fMRI]
+    target_skills: [bids-validate, openneuro-fetch, deidentify-human-neuro, fmri-pipeline]
+    purpose: "Cross-archive movie-watching benchmark (BIDS side)."
+
+  - id: dandi-000003
+    tier: gold
+    source: DANDI
+    accession: "000003"
+    modalities: [ecephys, behavior]
+    target_skills: [nwb-convert-validate, dandi-fetch, spike-pipeline]
+    purpose: "Canonical ecephys NWB benchmark from DANDI training materials."
+    pinning_status: "freeze published dandiset version"
+
+  - id: dandi-000022
+    tier: stretch
+    source: DANDI
+    accession: "000022"
+    modalities: [neuropixels, ecephys]
+    target_skills: [dandi-fetch, spike-pipeline]
+    purpose: "Allen Neuropixels NWB benchmark example from official DANDI docs."
+    pinning_status: "freeze published dandiset version"
+
+  - id: dandi-000244
+    tier: stretch
+    source: DANDI
+    accession: "000244"
+    modalities: [optical-physiology]
+    target_skills: [dandi-fetch]
+    purpose: "Future optical physiology plugin benchmark."
+
+  - id: dandi-000294
+    tier: smoke
+    source: DANDI
+    accession: "000294"
+    modalities: [intracellular, extracellular]
+    target_skills: [nwb-convert-validate]
+    purpose: "Multimodal NWB validation benchmark."
+
+cross_archive_pairs:
+  - id: movie-bids-nwb-pair
+    left:
+      source: OpenNeuro
+      accession: ds004798
+    right:
+      source: DANDI
+      accession: "000623"
+    purpose: "Demonstrate cross-archive orchestration across BIDS fMRI and NWB single-neuron/iEEG."
